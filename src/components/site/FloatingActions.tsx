@@ -1,4 +1,4 @@
-import { Phone, MapPin, Instagram, Facebook, MessageCircle, ArrowUp } from "lucide-react";
+import { CalendarCheck, Phone, MapPin, Instagram, Facebook, MessageCircle, ArrowUp } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useLang } from "@/lib/i18n";
 import { useMenuData } from "@/lib/menu-context";
@@ -9,6 +9,7 @@ export function FloatingActions() {
   const [showTop, setShowTop] = useState(false);
 
   const actions = [
+    { href: "/reserve", icon: CalendarCheck, label: "Reserve a table" },
     { href: restaurant.phoneHref, icon: Phone, label: "Call restaurant" },
     { href: restaurant.whatsapp, icon: MessageCircle, label: "WhatsApp" },
     { href: restaurant.maps, icon: MapPin, label: "Google Maps" },
